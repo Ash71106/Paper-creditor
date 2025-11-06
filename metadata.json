@@ -1,0 +1,5 @@
+{
+  "name": "Exam Paper Generator AI",
+  "description": "An AI-powered application that leverages past exam papers to generate new, relevant exam questions with high accuracy, assisting educators in creating comprehensive assessments.",
+  "requestFramePermissions": []
+}
